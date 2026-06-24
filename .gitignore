@@ -1,0 +1,8 @@
+# Python
+__pycache__/
+*.pyc
+
+# App runtime data
+swms.db
+reviewer.db
+uploads/
